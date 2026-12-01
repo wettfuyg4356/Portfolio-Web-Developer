@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Дмитриев Данил Портфолио — Frontend / Web-разработчик</title>
+<meta name="description" content="Портфолио Данила Дмитриева — студента 4 курса, начинающего веб-разработчика. HTML, CSS, JavaScript, Figma. Учебные проекты и макеты.">
+<meta name="theme-color" content="#F5F4EF">
+<meta property="og:title" content="Дмитриев Данил — Frontend / Web-разработчик">
+<meta property="og:description" content="Верстаю точно. Учусь быстро. Проекты на HTML, CSS, JS и макеты в Figma.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314161A'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='17' text-anchor='middle' fill='%23F5F4EF'%3EД%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+<div class="grid-overlay" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a href="#top" class="logo">Дмитриев Данил</a>
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+      <a href="#figma">Figma</a>
+      <a href="#learning">Сейчас изучаю</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary btn-small header-cta magnetic">Связаться</a>
+    <button class="burger" id="burgerBtn" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button> 
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <div class="eyebrow-line"><span class="dot"></span> Открыт для стажировок и проектов</div>
+      <h1 class="hero-title">
+        <span class="line"><span style="--l:0">Верстаю точно.</span></span>
+        <span class="line"><span style="--l:1">Учусь быстро.</span></span>
+        <span class="line"><span style="--l:2">Делаю <span class="accent-underline">красиво</span>.</span></span>
+      </h1>
+      <p class="hero-desc">
+        Студент 4 курса, специальность «Веб-разработчик». Начинающий фронтендер:
+        собираю интерфейсы из HTML, CSS и JavaScript, проектирую макеты в Figma.
+        Пока не знаю всего — но за каждую задачу берусь честно, довожу до конца
+        и не сдаю работу, пока она не устроит меня самого.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary magnetic">Смотреть проекты</a>
+        <a href="#contact" class="btn btn-ghost magnetic">Написать мне</a>
+      </div>
+    </div>
+
+    <div class="hero-side">
+
+      <div class="photo-slider" id="photoSlider" tabindex="0" aria-roledescription="карусель" aria-label="Фотографии">
+        <div class="deck" id="sliderTrack"><!-- карточки подставит JS --></div>
+        <span class="photo-tag">фото · 2026</span>
+        <div class="deck-controls">
+          <button class="deck-btn" id="sliderPrev" aria-label="Предыдущее фото">←</button>
+          <div class="deck-progress">
+            <span class="deck-count" id="deckCount">01 / 03</span>
+            <div class="deck-bar"><i id="deckBar"></i></div>
+          </div>
+          <button class="deck-btn" id="sliderNext" aria-label="Следующее фото">→</button>
+        </div>
+      </div>
+
+      <dl class="spec-plate">
+        <div class="spec-row"><dt>Курс</dt><dd>4 / 4, «Веб-разработчик»</dd></div>
+        <div class="spec-row"><dt>Стек</dt><dd>HTML · CSS · JavaScript</dd></div>
+        <div class="spec-row"><dt>Доп. навыки</dt><dd>Figma · SQL · PHP (основы)</dd></div>
+        <div class="spec-row"><dt>Сейчас</dt><dd>изучаю Python</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head-row reveal">
+      <h2 class="section-title">Обо мне</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-body reveal">
+        <p>
+          Я <strong>начинающий разработчик</strong> — пока не всемогущий и не знаю всех
+          фреймворков на свете. Но я перфекционист в хорошем смысле: мне важно,
+          чтобы вёрстка была не «на глаз», а точной — отступы, адаптив, поведение
+          на разных экранах.
+        </p>
+        <p>
+          Учусь каждый день, разбираю чужой код, читаю документацию и не боюсь
+          задавать вопросы. При этом умею укладываться в сроки — для меня качество
+          и дедлайн не противоречат друг другу, а часть одной задачи.
+        </p>
+      </div>
+      <div class="about-body reveal">
+        <p>
+          Сайты пишу сам, руками. Нейросети использую как инструмент, а не как автора:
+          прошу найти баг, предложить вариант адаптации под мобильные экраны,
+          покритиковать дизайн — финальное решение всегда за мной.
+        </p>
+        <p>
+          Мне важно, чтобы заказчик и работодатель были довольны результатом.
+          Поэтому спокойно отношусь к правкам, не прячу ошибки, а разбираю их —
+          это ускоряет рост. Сейчас параллельно с вёрсткой изучаю Python и уже
+          собрал на нём небольшого Telegram-бота.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section section-alt" id="skills">
+  <div class="wrap">
+    <div class="section-head-row reveal">
+      <div>
+        <h2 class="section-title">Навыки</h2>
+        <p class="section-lead">Основной стек — фронтенд и вёрстка, плюс база для полного цикла разработки.</p>
+      </div>
+    </div>
+    <div class="skills-grid reveal-stagger" id="skillsGrid"></div>
+  </div>
+</section>
+
+
+<section class="section" id="ai">
+  <div class="wrap">
+    <div class="section-head-row reveal">
+      <div>
+        <h2 class="section-title">Как использую ИИ</h2>
+        <p class="section-lead">Пишу код сам. Нейросети подключаю точечно — под конкретную задачу, а не вместо себя.</p>
+      </div>
+    </div>
+    <div class="ai-grid reveal-stagger" id="aiGrid"></div>
+  </div>
+</section>
+
+
+<section class="section section-alt" id="projects">
+  <div class="wrap">
+    <div class="section-head-row reveal">
+      <div>
+        <h2 class="section-title">Проекты</h2>
+        <p class="section-lead">Учебные работы, на которых оттачиваю навыки. Клик по превью открывает сайт.</p>
+      </div>
+    </div>
+    <div class="projects-grid reveal-stagger" id="projectsGrid"></div>
+
+    <div class="projects-cta reveal" id="projectsCta">
+      <button class="more-btn magnetic" id="projectsToggle" aria-expanded="false" aria-controls="projectsMore">
+        <span class="more-thumbs" id="moreThumbs" aria-hidden="true"></span>
+        <span class="more-label" id="moreLabel">Показать ещё проекты</span>
+        <span class="more-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+
+    <div class="projects-more" id="projectsMore" inert>
+      <div class="projects-more-inner">
+        <div class="projects-grid" id="projectsGridMore"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="figma">
+  <div class="wrap">
+    <div class="section-head-row reveal">
+      <div>
+        <h2 class="section-title">Макеты в Figma</h2>
+        <p class="section-lead">Проектирование интерфейсов до вёрстки: от вайрфрейма до кликабельного макета.</p>
+      </div>
+    </div>
+    <div class="figma-grid reveal-stagger" id="figmaGrid"></div>
+  </div>
+</section>
+
+
+<section class="section section-alt" id="learning">
+  <div class="wrap">
+    <div class="section-head-row reveal">
+      <div>
+        <h2 class="section-title">Сейчас изучаю</h2>
+      </div>
+    </div>
+    <div class="learning-grid">
+      <div class="learning-text reveal">
+        <p>
+          <strong>Python</strong> — чтобы понимать бэкенд не только на уровне PHP и SQL-запросов,
+          а и писать собственную логику. Первый практический результат — Telegram-бот,
+          разбор архитектуры и доработка в процессе.
+        </p>
+        <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Репозиторий бота на GitHub</a>
+      </div>
+      <div class="learning-card reveal">
+        <p class="learning-card-label">Python · pet-проект</p>
+        <h3 class="learning-card-title">Telegram-бот</h3>
+        <p class="learning-card-desc">
+          Попробовал сделать бота для себя — он ищет выгодные цены на технику. Бот пока на стадии разработки, но в будущем я хочу довести его до уровня, на котором он станет хорошим инструментом для продаж.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="section-head-row reveal">
+      <div>
+        <h2 class="section-title">Контакты</h2>
+        <p class="section-lead">Открыт к предложениям по стажировке, фрилансу и совместным проектам.</p>
+      </div>
+    </div>
+    <div class="contact-grid">
+      <ul class="contact-list reveal">
+        <li><span>Gmail</span><a href="mailto:zhenenkovamarusy@gmail.com">zhenenkovamarusy@gmail.com</a></li>
+        <li><span>Telegram</span><a href="https://t.me/Danya75847r647" target="_blank" rel="noopener">@Danya75847r647</a></li>
+        <li><span>mail.ru</span><a href="mailto:danil_dmitriyev_2020@mail.ru">danil_dmitriyev_2020@mail.ru</a></li>
+      </ul>
+      <form class="contact-form reveal" id="contactForm">
+        <label>Имя<input type="text" id="cf-name" autocomplete="name" required></label>
+        <label>Email для ответа<input type="email" id="cf-email" autocomplete="email" required></label>
+        <label>Сообщение<textarea id="cf-message" rows="5" required></textarea></label>
+        <button type="submit" class="btn btn-primary">Отправить</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>© <span id="year"></span> Дмитриев Данил. Собрано руками, с помощью HTML, CSS и JS.</p>
+    <a href="#top" class="to-top">Наверх ↑</a>
+  </div>
+</footer>
+
+<div class="transition-overlay" id="transitionOverlay"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
